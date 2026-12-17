@@ -105,11 +105,11 @@ et push immédiat.
 ## Branches de ce projet : `dev` et `main` seulement
 
 Pas de branche de fonctionnalité, pas de pull request. On travaille sur `dev`,
-on merge en fast-forward sur `main` après l'accord explicite de l'utilisateur.
+on merge sur `main` par un commit de merge (`--no-ff`) après l'accord explicite
+de l'utilisateur.
 
 - `main` : production.
-- `dev` : intégration. Chaque push peut déclencher une preview à montrer au
-  client.
+- `dev` : intégration. Chaque push déclenche une preview Vercel.
 
 ### Travail courant
 
@@ -125,29 +125,18 @@ git push origin dev
 
 **Demande explicite de l'utilisateur requise. Jamais en autonomie.**
 
+Commit de merge, pas de fast-forward : tout l'historique de `main` est fait de
+merges `--no-ff` avec un message `merge: <résumé>`.
+
 ```bash
 git checkout main
-git merge --ff-only dev   # fast-forward uniquement
+git merge --no-ff dev -m "merge: <résumé du changement>"
 git push origin main
 git checkout dev
 ```
 
-Si `--ff-only` échoue, `main` a divergé de `dev` : stop, comprendre, ne pas
-forcer.
-
 ## Pour ce projet
 
-Ce bloc prime sur les sections génériques ci-dessus quand elles divergent.
-
-- **Merge `dev` vers `main` : commit de merge, pas de fast-forward.** Tout
-  l'historique de `main` est fait de merges `--no-ff` avec un message
-  `merge: <résumé>` :
-  ```bash
-  git checkout main
-  git merge --no-ff dev -m "merge: <résumé du changement>"
-  git push origin main
-  git checkout dev
-  ```
 - **Format des commits** : le scope est d'usage, `type(scope): description`
   (ex. `fix(pwa): ...`, `docs(statut): ...`, `feat(reservations): ...`).
 - **Un push sur `main` déploie la production** (Vercel, www.derviche-pro.fr).
@@ -163,5 +152,3 @@ Ce bloc prime sur les sections génériques ci-dessus quand elles divergent.
   toute seule : le restaurer avec `git checkout -- supabase/.temp/cli-latest`).
 - La branche `feature/database-schema` date de décembre 2025 et est déjà
   dans `main` : ce n'est pas un modèle de travail.
-
-> À COMPLÉTER : ce que déclenche un push sur `dev` (preview Vercel ou non).

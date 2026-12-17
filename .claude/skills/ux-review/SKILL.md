@@ -87,9 +87,10 @@ Si aucun critere n'est rempli, ne rien ajouter au rapport.
 
 ## Pour ce projet
 
-- **Compte de test** : À COMPLÉTER. Aucun compte de test n'est documenté dans
-  le dépôt (`supabase/seed/` est vide). Les droits changent l'écran : il en
-  faut un par rôle (`admin`, `externe`, `company`, `professional`).
+- **Compte de test** : à compléter plus tard. Aucun compte de test n'est
+  documenté dans le dépôt (`supabase/seed/` est vide). Les droits changent
+  l'écran : il en faut un par rôle (`admin`, `externe`, `company`,
+  `professional`).
 - **Écrans et supports** : admin (`/admin`, surtout sur ordinateur), PWA
   d'accueil (`/accueil`, sur téléphone le jour du spectacle : 375 px en
   priorité), catalogue public et réservation, tableau de bord compagnie
@@ -97,8 +98,9 @@ Si aucun critere n'est rempli, ne rien ajouter au rapport.
 - **Utilisateurs** : pas techniciens. Aucun terme technique à l'écran.
 - **Langue** : français uniquement.
 - **Thèmes** : couleurs réglables dans `/admin/preferences`, section
-  Apparence (`src/lib/theme/`). À COMPLÉTER : le mode sombre (`.dark` dans
-  `globals.css`) est-il proposé aux utilisateurs ?
+  Apparence (`src/lib/theme/`). Le mode sombre n'est pas proposé aux
+  utilisateurs : la revue porte sur le thème clair seulement, malgré les
+  variables `.dark` de `globals.css`.
 - **Vocabulaire du client** :
   - « professionnel », jamais « programmateur » ;
   - « spectacle », « compagnie », « lieu » (menu « Lieux », table `venues`) ;
