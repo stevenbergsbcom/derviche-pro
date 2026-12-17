@@ -378,3 +378,34 @@ Session qui ajoute un toggle sur un template email → mettre à jour :
 - Rechercher des mots-clés dans `src/app/admin/aide/content/` avec votre éditeur
 - Consulter la sidebar en live (`/admin/aide`) pour voir où se placerait le nouvel article
 - En cas de doute, privilégier la mise à jour plutôt que l'omission
+
+---
+
+## Skills du projet
+
+<!-- skills:debut -->
+- `ask-sonner` : guide de Sonner, la librairie de toasts.
+- `break-ui` : test des écrans avec des données extrêmes mais réalistes.
+- `choreograph` : coordination de plusieurs éléments animés ; requis par emil-design-eng et review-animations.
+- `code-audit` : rapport d'audit par sévérité avant un merge, sans modifier le code.
+- `emil-design-eng` : finition d'interface : états au clic et au survol, durées, easing.
+- `fix-layout-shift` : détection et correction des sauts de mise en page, vidéo avant et après.
+- `git-workflow` : commits, branches, merge et recherche de secrets.
+- `interrupt-ui` : vérifie que chaque animation peut être interrompue à mi-course.
+- `learn-taste` : transforme les corrections de design d'une session en règles dans DESIGN.md. Appel manuel : `/learn-taste`.
+- `mobile-native` : correctifs pour qu'un site se comporte comme une app sur téléphone.
+- `remove-animations` : retrait des animations inutiles sur les surfaces à usage fréquent.
+- `review-animations` : revue stricte du code d'animation. Appel manuel : `/review-animations`.
+- `ux-review` : revue UX courte d'une page ou d'un formulaire avant livraison.
+<!-- skills:fin -->
+
+## Skills à appel manuel : me les proposer
+
+Je ne pense pas à les lancer. Quand la situation correspond, me le dire en
+une ligne avec la commande à taper et la raison, puis continuer le travail.
+Ne jamais les lancer à ma place, et une seule fois pour le même travail.
+
+| Situation | Proposer |
+|---|---|
+| J'ai corrigé plusieurs choix de design pendant la session | `/learn-taste`, en fin de session |
+| Du code d'animation vient d'être écrit ou modifié | `/review-animations` |
