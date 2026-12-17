@@ -422,6 +422,7 @@
 |---------|---------|-------------|----------|
 | Timezone crons | `reminders/queries.ts` | UTC naïf — nécessite timezone configurable | 🟡 Basse |
 | RGPD purge auto | — | Durées stockées dans préférences, aucune purge cron planifiée | 🟡 Basse |
+| `AGENTS.md` de Next | `AGENTS.md`, `CLAUDE.md` | À la prochaine mise à jour de Next vers une version qui embarque sa documentation, `next dev` écrira `AGENTS.md`. Lancer alors `bash ~/Desktop/claude-starter-kit/nouveau-projet.sh --dest . --verifier` pour l'importer dans `CLAUDE.md` | 🟡 Basse |
 
 ---
 
